@@ -1,0 +1,105 @@
+[16-Jul-2025 10:33:40 UTC] PHP Fatal error:  During inheritance of ArrayAccess: Uncaught ErrorException: Return type of Illuminate\Support\Collection::offsetExists($key) should either be compatible with ArrayAccess::offsetExists(mixed $offset): bool, or the #[\ReturnTypeWillChange] attribute should be used to temporarily suppress the notice in /home/admidjng/backend.admindaktarinyumbani.org/vendor/laravel/framework/src/Illuminate/Collections/Collection.php:1459
+Stack trace:
+#0 /home/admidjng/backend.admindaktarinyumbani.org/vendor/laravel/framework/src/Illuminate/Collections/Collection.php(13): Illuminate\Foundation\Bootstrap\HandleExceptions->handleError()
+#1 /home/admidjng/backend.admindaktarinyumbani.org/vendor/composer/ClassLoader.php(576): include('/home/admidjng/...')
+#2 /home/admidjng/backend.admindaktarinyumbani.org/vendor/composer/ClassLoader.php(427): Composer\Autoload\{closure}()
+#3 /home/admidjng/backend.admindaktarinyumbani.org/vendor/laravel/framework/src/Illuminate/Collections/helpers.php(15): Composer\Autoload\ClassLoader->loadClass()
+#4 /home/admidjng/backend.admindaktarinyumbani.org/vendor/laravel/framework/src/Illuminate/Foundation/PackageManifest.php(89): collect()
+#5 /home/admidjng/backend.admindaktarinyumbani.org/vendor/laravel/framework/src/Illuminate/Foundation/PackageManifest.php(78): Illuminate\Foundation\PackageManifest->config()
+#6 /home/admidjng/backend.admindaktarinyumbani.org/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/RegisterFacades.php(26): Illuminate\Foundation\PackageManifest->aliases()
+#7 /home/admidjng/backend.admindaktarinyumbani.org/vendor/laravel/framework/src/Illuminate/Foundation/Application.php(237): Illuminate\Foundation\Bootstrap\RegisterFacades->bootstrap()
+#8 /home/admidjng/backend.admindaktarinyumbani.org/vendor/laravel/framework/src/Illuminate/Foundation/Http/Kernel.php(152): Illuminate\Foundation\Application->bootstrapWith()
+#9 /home/admidjng/backend.admindaktarinyumbani.org/vendor/laravel/framework/src/Illuminate/Foundation/Http/Kernel.php(136): Illuminate\Foundation\Http\Kernel->bootstrap()
+#10 /home/admidjng/backend.admindaktarinyumbani.org/vendor/laravel/framework/src/Illuminate/Foundation/Http/Kernel.php(110): Illuminate\Foundation\Http\Kernel->sendRequestThroughRouter()
+#11 /home/admidjng/backend.admindaktarinyumbani.org/index.php(52): Illuminate\Foundation\Http\Kernel->handle()
+#12 {main} in /home/admidjng/backend.admindaktarinyumbani.org/vendor/laravel/framework/src/Illuminate/Collections/Collection.php on line 13
+[16-Jul-2025 15:34:46 UTC] PHP Fatal error:  During inheritance of ArrayAccess: Uncaught ErrorException: Return type of Illuminate\Support\Collection::offsetExists($key) should either be compatible with ArrayAccess::offsetExists(mixed $offset): bool, or the #[\ReturnTypeWillChange] attribute should be used to temporarily suppress the notice in /home/admidjng/backend.admindaktarinyumbani.org/vendor/laravel/framework/src/Illuminate/Collections/Collection.php:1459
+Stack trace:
+#0 /home/admidjng/backend.admindaktarinyumbani.org/vendor/laravel/framework/src/Illuminate/Collections/Collection.php(13): Illuminate\Foundation\Bootstrap\HandleExceptions->handleError()
+#1 /home/admidjng/backend.admindaktarinyumbani.org/vendor/composer/ClassLoader.php(576): include('/home/admidjng/...')
+#2 /home/admidjng/backend.admindaktarinyumbani.org/vendor/composer/ClassLoader.php(427): Composer\Autoload\{closure}()
+#3 /home/admidjng/backend.admindaktarinyumbani.org/vendor/laravel/framework/src/Illuminate/Collections/helpers.php(15): Composer\Autoload\ClassLoader->loadClass()
+#4 /home/admidjng/backend.admindaktarinyumbani.org/vendor/laravel/framework/src/Illuminate/Foundation/PackageManifest.php(89): collect()
+#5 /home/admidjng/backend.admindaktarinyumbani.org/vendor/laravel/framework/src/Illuminate/Foundation/PackageManifest.php(78): Illuminate\Foundation\PackageManifest->config()
+#6 /home/admidjng/backend.admindaktarinyumbani.org/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/RegisterFacades.php(26): Illuminate\Foundation\PackageManifest->aliases()
+#7 /home/admidjng/backend.admindaktarinyumbani.org/vendor/laravel/framework/src/Illuminate/Foundation/Application.php(237): Illuminate\Foundation\Bootstrap\RegisterFacades->bootstrap()
+#8 /home/admidjng/backend.admindaktarinyumbani.org/vendor/laravel/framework/src/Illuminate/Foundation/Http/Kernel.php(152): Illuminate\Foundation\Application->bootstrapWith()
+#9 /home/admidjng/backend.admindaktarinyumbani.org/vendor/laravel/framework/src/Illuminate/Foundation/Http/Kernel.php(136): Illuminate\Foundation\Http\Kernel->bootstrap()
+#10 /home/admidjng/backend.admindaktarinyumbani.org/vendor/laravel/framework/src/Illuminate/Foundation/Http/Kernel.php(110): Illuminate\Foundation\Http\Kernel->sendRequestThroughRouter()
+#11 /home/admidjng/backend.admindaktarinyumbani.org/index.php(52): Illuminate\Foundation\Http\Kernel->handle()
+#12 {main} in /home/admidjng/backend.admindaktarinyumbani.org/vendor/laravel/framework/src/Illuminate/Collections/Collection.php on line 13
+[16-Jul-2025 15:47:04 UTC] PHP Fatal error:  During inheritance of ArrayAccess: Uncaught ErrorException: Return type of Illuminate\Support\Collection::offsetExists($key) should either be compatible with ArrayAccess::offsetExists(mixed $offset): bool, or the #[\ReturnTypeWillChange] attribute should be used to temporarily suppress the notice in /home/admidjng/backend.admindaktarinyumbani.org/vendor/laravel/framework/src/Illuminate/Collections/Collection.php:1459
+Stack trace:
+#0 /home/admidjng/backend.admindaktarinyumbani.org/vendor/laravel/framework/src/Illuminate/Collections/Collection.php(13): Illuminate\Foundation\Bootstrap\HandleExceptions->handleError()
+#1 /home/admidjng/backend.admindaktarinyumbani.org/vendor/composer/ClassLoader.php(576): include('/home/admidjng/...')
+#2 /home/admidjng/backend.admindaktarinyumbani.org/vendor/composer/ClassLoader.php(427): Composer\Autoload\{closure}()
+#3 /home/admidjng/backend.admindaktarinyumbani.org/vendor/laravel/framework/src/Illuminate/Collections/helpers.php(15): Composer\Autoload\ClassLoader->loadClass()
+#4 /home/admidjng/backend.admindaktarinyumbani.org/vendor/laravel/framework/src/Illuminate/Foundation/PackageManifest.php(89): collect()
+#5 /home/admidjng/backend.admindaktarinyumbani.org/vendor/laravel/framework/src/Illuminate/Foundation/PackageManifest.php(78): Illuminate\Foundation\PackageManifest->config()
+#6 /home/admidjng/backend.admindaktarinyumbani.org/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/RegisterFacades.php(26): Illuminate\Foundation\PackageManifest->aliases()
+#7 /home/admidjng/backend.admindaktarinyumbani.org/vendor/laravel/framework/src/Illuminate/Foundation/Application.php(237): Illuminate\Foundation\Bootstrap\RegisterFacades->bootstrap()
+#8 /home/admidjng/backend.admindaktarinyumbani.org/vendor/laravel/framework/src/Illuminate/Foundation/Http/Kernel.php(152): Illuminate\Foundation\Application->bootstrapWith()
+#9 /home/admidjng/backend.admindaktarinyumbani.org/vendor/laravel/framework/src/Illuminate/Foundation/Http/Kernel.php(136): Illuminate\Foundation\Http\Kernel->bootstrap()
+#10 /home/admidjng/backend.admindaktarinyumbani.org/vendor/laravel/framework/src/Illuminate/Foundation/Http/Kernel.php(110): Illuminate\Foundation\Http\Kernel->sendRequestThroughRouter()
+#11 /home/admidjng/backend.admindaktarinyumbani.org/index.php(52): Illuminate\Foundation\Http\Kernel->handle()
+#12 {main} in /home/admidjng/backend.admindaktarinyumbani.org/vendor/laravel/framework/src/Illuminate/Collections/Collection.php on line 13
+[17-Jul-2025 08:19:59 UTC] PHP Fatal error:  During inheritance of ArrayAccess: Uncaught ErrorException: Return type of Illuminate\Support\Collection::offsetExists($key) should either be compatible with ArrayAccess::offsetExists(mixed $offset): bool, or the #[\ReturnTypeWillChange] attribute should be used to temporarily suppress the notice in /home/admidjng/backend.admindaktarinyumbani.org/vendor/laravel/framework/src/Illuminate/Collections/Collection.php:1459
+Stack trace:
+#0 /home/admidjng/backend.admindaktarinyumbani.org/vendor/laravel/framework/src/Illuminate/Collections/Collection.php(13): Illuminate\Foundation\Bootstrap\HandleExceptions->handleError()
+#1 /home/admidjng/backend.admindaktarinyumbani.org/vendor/composer/ClassLoader.php(576): include('/home/admidjng/...')
+#2 /home/admidjng/backend.admindaktarinyumbani.org/vendor/composer/ClassLoader.php(427): Composer\Autoload\{closure}()
+#3 /home/admidjng/backend.admindaktarinyumbani.org/vendor/laravel/framework/src/Illuminate/Collections/helpers.php(15): Composer\Autoload\ClassLoader->loadClass()
+#4 /home/admidjng/backend.admindaktarinyumbani.org/vendor/laravel/framework/src/Illuminate/Foundation/PackageManifest.php(89): collect()
+#5 /home/admidjng/backend.admindaktarinyumbani.org/vendor/laravel/framework/src/Illuminate/Foundation/PackageManifest.php(78): Illuminate\Foundation\PackageManifest->config()
+#6 /home/admidjng/backend.admindaktarinyumbani.org/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/RegisterFacades.php(26): Illuminate\Foundation\PackageManifest->aliases()
+#7 /home/admidjng/backend.admindaktarinyumbani.org/vendor/laravel/framework/src/Illuminate/Foundation/Application.php(237): Illuminate\Foundation\Bootstrap\RegisterFacades->bootstrap()
+#8 /home/admidjng/backend.admindaktarinyumbani.org/vendor/laravel/framework/src/Illuminate/Foundation/Http/Kernel.php(152): Illuminate\Foundation\Application->bootstrapWith()
+#9 /home/admidjng/backend.admindaktarinyumbani.org/vendor/laravel/framework/src/Illuminate/Foundation/Http/Kernel.php(136): Illuminate\Foundation\Http\Kernel->bootstrap()
+#10 /home/admidjng/backend.admindaktarinyumbani.org/vendor/laravel/framework/src/Illuminate/Foundation/Http/Kernel.php(110): Illuminate\Foundation\Http\Kernel->sendRequestThroughRouter()
+#11 /home/admidjng/backend.admindaktarinyumbani.org/index.php(52): Illuminate\Foundation\Http\Kernel->handle()
+#12 {main} in /home/admidjng/backend.admindaktarinyumbani.org/vendor/laravel/framework/src/Illuminate/Collections/Collection.php on line 13
+[17-Jul-2025 08:20:01 UTC] PHP Fatal error:  During inheritance of ArrayAccess: Uncaught ErrorException: Return type of Illuminate\Support\Collection::offsetExists($key) should either be compatible with ArrayAccess::offsetExists(mixed $offset): bool, or the #[\ReturnTypeWillChange] attribute should be used to temporarily suppress the notice in /home/admidjng/backend.admindaktarinyumbani.org/vendor/laravel/framework/src/Illuminate/Collections/Collection.php:1459
+Stack trace:
+#0 /home/admidjng/backend.admindaktarinyumbani.org/vendor/laravel/framework/src/Illuminate/Collections/Collection.php(13): Illuminate\Foundation\Bootstrap\HandleExceptions->handleError()
+#1 /home/admidjng/backend.admindaktarinyumbani.org/vendor/composer/ClassLoader.php(576): include('/home/admidjng/...')
+#2 /home/admidjng/backend.admindaktarinyumbani.org/vendor/composer/ClassLoader.php(427): Composer\Autoload\{closure}()
+#3 /home/admidjng/backend.admindaktarinyumbani.org/vendor/laravel/framework/src/Illuminate/Collections/helpers.php(15): Composer\Autoload\ClassLoader->loadClass()
+#4 /home/admidjng/backend.admindaktarinyumbani.org/vendor/laravel/framework/src/Illuminate/Foundation/PackageManifest.php(89): collect()
+#5 /home/admidjng/backend.admindaktarinyumbani.org/vendor/laravel/framework/src/Illuminate/Foundation/PackageManifest.php(78): Illuminate\Foundation\PackageManifest->config()
+#6 /home/admidjng/backend.admindaktarinyumbani.org/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/RegisterFacades.php(26): Illuminate\Foundation\PackageManifest->aliases()
+#7 /home/admidjng/backend.admindaktarinyumbani.org/vendor/laravel/framework/src/Illuminate/Foundation/Application.php(237): Illuminate\Foundation\Bootstrap\RegisterFacades->bootstrap()
+#8 /home/admidjng/backend.admindaktarinyumbani.org/vendor/laravel/framework/src/Illuminate/Foundation/Http/Kernel.php(152): Illuminate\Foundation\Application->bootstrapWith()
+#9 /home/admidjng/backend.admindaktarinyumbani.org/vendor/laravel/framework/src/Illuminate/Foundation/Http/Kernel.php(136): Illuminate\Foundation\Http\Kernel->bootstrap()
+#10 /home/admidjng/backend.admindaktarinyumbani.org/vendor/laravel/framework/src/Illuminate/Foundation/Http/Kernel.php(110): Illuminate\Foundation\Http\Kernel->sendRequestThroughRouter()
+#11 /home/admidjng/backend.admindaktarinyumbani.org/index.php(52): Illuminate\Foundation\Http\Kernel->handle()
+#12 {main} in /home/admidjng/backend.admindaktarinyumbani.org/vendor/laravel/framework/src/Illuminate/Collections/Collection.php on line 13
+[17-Jul-2025 08:23:51 UTC] PHP Fatal error:  During inheritance of ArrayAccess: Uncaught ErrorException: Return type of Illuminate\Support\Collection::offsetExists($key) should either be compatible with ArrayAccess::offsetExists(mixed $offset): bool, or the #[\ReturnTypeWillChange] attribute should be used to temporarily suppress the notice in /home/admidjng/backend.admindaktarinyumbani.org/vendor/laravel/framework/src/Illuminate/Collections/Collection.php:1459
+Stack trace:
+#0 /home/admidjng/backend.admindaktarinyumbani.org/vendor/laravel/framework/src/Illuminate/Collections/Collection.php(13): Illuminate\Foundation\Bootstrap\HandleExceptions->handleError()
+#1 /home/admidjng/backend.admindaktarinyumbani.org/vendor/composer/ClassLoader.php(576): include('/home/admidjng/...')
+#2 /home/admidjng/backend.admindaktarinyumbani.org/vendor/composer/ClassLoader.php(427): Composer\Autoload\{closure}()
+#3 /home/admidjng/backend.admindaktarinyumbani.org/vendor/laravel/framework/src/Illuminate/Collections/helpers.php(15): Composer\Autoload\ClassLoader->loadClass()
+#4 /home/admidjng/backend.admindaktarinyumbani.org/vendor/laravel/framework/src/Illuminate/Foundation/PackageManifest.php(89): collect()
+#5 /home/admidjng/backend.admindaktarinyumbani.org/vendor/laravel/framework/src/Illuminate/Foundation/PackageManifest.php(78): Illuminate\Foundation\PackageManifest->config()
+#6 /home/admidjng/backend.admindaktarinyumbani.org/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/RegisterFacades.php(26): Illuminate\Foundation\PackageManifest->aliases()
+#7 /home/admidjng/backend.admindaktarinyumbani.org/vendor/laravel/framework/src/Illuminate/Foundation/Application.php(237): Illuminate\Foundation\Bootstrap\RegisterFacades->bootstrap()
+#8 /home/admidjng/backend.admindaktarinyumbani.org/vendor/laravel/framework/src/Illuminate/Foundation/Http/Kernel.php(152): Illuminate\Foundation\Application->bootstrapWith()
+#9 /home/admidjng/backend.admindaktarinyumbani.org/vendor/laravel/framework/src/Illuminate/Foundation/Http/Kernel.php(136): Illuminate\Foundation\Http\Kernel->bootstrap()
+#10 /home/admidjng/backend.admindaktarinyumbani.org/vendor/laravel/framework/src/Illuminate/Foundation/Http/Kernel.php(110): Illuminate\Foundation\Http\Kernel->sendRequestThroughRouter()
+#11 /home/admidjng/backend.admindaktarinyumbani.org/index.php(52): Illuminate\Foundation\Http\Kernel->handle()
+#12 {main} in /home/admidjng/backend.admindaktarinyumbani.org/vendor/laravel/framework/src/Illuminate/Collections/Collection.php on line 13
+[24-Feb-2026 13:41:20 UTC] PHP Fatal error:  Access level to App\Http\Controllers\ServiceRequestController::returnJsonResponse() must be public (as in class App\Http\Controllers\Controller) in /home/admidjng/backend.admindaktarinyumbani.org/app/Http/Controllers/ServiceRequestController.php on line 30
+[24-Feb-2026 13:41:36 UTC] PHP Fatal error:  Access level to App\Http\Controllers\ServiceRequestController::returnJsonResponse() must be public (as in class App\Http\Controllers\Controller) in /home/admidjng/backend.admindaktarinyumbani.org/app/Http/Controllers/ServiceRequestController.php on line 30
+[24-Feb-2026 14:17:02 UTC] PHP Fatal error:  Access level to App\Http\Controllers\ServiceRequestController::returnJsonResponse() must be public (as in class App\Http\Controllers\Controller) in /home/admidjng/backend.admindaktarinyumbani.org/app/Http/Controllers/ServiceRequestController.php on line 30
+[24-Feb-2026 14:36:14 UTC] PHP Fatal error:  Access level to App\Http\Controllers\ServiceRequestController::returnJsonResponse() must be public (as in class App\Http\Controllers\Controller) in /home/admidjng/backend.admindaktarinyumbani.org/app/Http/Controllers/ServiceRequestController.php on line 30
+[24-Feb-2026 15:09:41 UTC] PHP Fatal error:  Access level to App\Http\Controllers\ServiceRequestController::returnJsonResponse() must be public (as in class App\Http\Controllers\Controller) in /home/admidjng/backend.admindaktarinyumbani.org/app/Http/Controllers/ServiceRequestController.php on line 30
+[24-Feb-2026 15:35:53 UTC] PHP Fatal error:  Access level to App\Http\Controllers\ServiceRequestController::returnJsonResponse() must be public (as in class App\Http\Controllers\Controller) in /home/admidjng/backend.admindaktarinyumbani.org/app/Http/Controllers/ServiceRequestController.php on line 30
+[26-Feb-2026 07:25:38 UTC] PHP Fatal error:  Access level to App\Http\Controllers\ServiceRequestController::returnJsonResponse() must be public (as in class App\Http\Controllers\Controller) in /home/admidjng/backend.admindaktarinyumbani.org/app/Http/Controllers/ServiceRequestController.php on line 30
+[26-Feb-2026 08:14:56 UTC] PHP Fatal error:  Access level to App\Http\Controllers\ServiceRequestController::returnJsonResponse() must be public (as in class App\Http\Controllers\Controller) in /home/admidjng/backend.admindaktarinyumbani.org/app/Http/Controllers/ServiceRequestController.php on line 30
+[26-Feb-2026 08:34:07 UTC] PHP Fatal error:  Access level to App\Http\Controllers\ServiceRequestController::returnJsonResponse() must be public (as in class App\Http\Controllers\Controller) in /home/admidjng/backend.admindaktarinyumbani.org/app/Http/Controllers/ServiceRequestController.php on line 30
+[26-Feb-2026 08:40:25 UTC] PHP Fatal error:  Access level to App\Http\Controllers\ServiceRequestController::returnJsonResponse() must be public (as in class App\Http\Controllers\Controller) in /home/admidjng/backend.admindaktarinyumbani.org/app/Http/Controllers/ServiceRequestController.php on line 30
+[01-Mar-2026 08:36:40 UTC] PHP Fatal error:  Cannot redeclare App\Http\Controllers\ServiceProviderController::startRequest() in /home/admidjng/backend.admindaktarinyumbani.org/app/Http/Controllers/ServiceProviderController.php on line 555
+[01-Mar-2026 08:36:47 UTC] PHP Fatal error:  Cannot redeclare App\Http\Controllers\ServiceProviderController::startRequest() in /home/admidjng/backend.admindaktarinyumbani.org/app/Http/Controllers/ServiceProviderController.php on line 555
+[01-Mar-2026 08:37:11 UTC] PHP Fatal error:  Cannot redeclare App\Http\Controllers\ServiceProviderController::startRequest() in /home/admidjng/backend.admindaktarinyumbani.org/app/Http/Controllers/ServiceProviderController.php on line 555
+[01-Mar-2026 08:37:20 UTC] PHP Fatal error:  Cannot redeclare App\Http\Controllers\ServiceProviderController::startRequest() in /home/admidjng/backend.admindaktarinyumbani.org/app/Http/Controllers/ServiceProviderController.php on line 555
+[02-Mar-2026 06:39:38 UTC] PHP Fatal error:  Cannot redeclare App\Http\Controllers\ServiceProviderController::startRequest() in /home/admidjng/backend.admindaktarinyumbani.org/app/Http/Controllers/ServiceProviderController.php on line 555
